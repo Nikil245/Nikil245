@@ -1,63 +1,74 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Nikil S Suvarna — Full-Stack Developer and AI & ML Engineering student at MITE, building practical web applications and intelligent software systems." />
+  <img src="./assets/motion-header.svg" width="100%" alt="Nikil S Suvarna — Full-stack developer and AI & ML Engineering student at MITE. Open to internships and collaborations." />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nikil-s-suvarna-26bb9037a/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Nikil245?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/nikil-s-suvarna-26bb9037a/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Nikil245?tab=repositories">All repositories</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/nikil_suvarna/">Instagram</a>
-</p>
-
-<p align="center">
-  <code>Python</code> &nbsp; <code>Java</code> &nbsp; <code>React</code> &nbsp; <code>FastAPI</code> &nbsp; <code>PostgreSQL</code>
 </p>
 
 ## Selected work
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/samprith02/VidyaERP"><img src="./assets/vidyaerp.svg" alt="VidyaERP — Multi-agent institutional workflow system. Python, FastAPI, React and PostgreSQL." width="100%" /></a>
-      <br/>
-      <a href="https://github.com/samprith02/VidyaERP">Repository</a> &nbsp; · &nbsp; <a href="https://vidyaerp.onrender.com/login">Live app</a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/gdarena.svg" alt="GDArena — AI-powered voice-based group discussion simulator in a 3D round-table environment." width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://colour-your-drape-frontend.onrender.com/login"><img src="./assets/colour-your-drape.svg" alt="Colour Your Drape — Business inventory and analytics dashboard built using React, Node.js and Firebase." width="100%" /></a>
-      <br/>
-      <a href="https://colour-your-drape-frontend.onrender.com/login">Live app</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Nikil245/lockin-clock"><img src="./assets/lockin-clock.svg" alt="LockIn Clock — Retro flip clock and Pomodoro focus web app built with React, Tailwind CSS and Framer Motion." width="100%" /></a>
-      <br/>
-      <a href="https://github.com/Nikil245/lockin-clock">Repository</a> &nbsp; · &nbsp; <a href="https://lockin-clock.onrender.com">Live app</a>
-    </td>
-  </tr>
-</table>
+### VidyaERP / MAWOS
 
-[Explore all repositories](https://github.com/Nikil245?tab=repositories)
+Multi-agent workflow orchestration system for educational institutions. Final-year group project automating academic and administrative tasks using specialized agents.
+
+<a href="https://github.com/samprith02/VidyaERP"><img src="./assets/vidyaerp-screen.svg" width="100%" alt="Actual VidyaERP / MAWOS registrar administration dashboard" /></a>
+
+**Python · FastAPI · React · PostgreSQL · Redis · LangGraph**
+
+[Repository](https://github.com/samprith02/VidyaERP) · [Live application](https://vidyaerp.onrender.com/login)
+
+### GDArena
+
+AI-powered group discussion simulator with real-time voice interaction, distinct AI participants, and an immersive 3D round-table environment.
+
+<img src="./assets/gdarena-screen.svg" width="100%" alt="Actual GDArena 3D discussion room showing AI participants, speaking queue and voice controls" />
+
+**FastAPI · WebSockets · Voice AI · 3D environment**
+
+### Colour Your Drape
+
+Full-stack business management dashboard for inventory, order management, secure authentication and business analytics.
+
+<a href="https://colour-your-drape-frontend.onrender.com/login"><img src="./assets/colour-your-drape-screen.svg" width="100%" alt="Actual Colour Your Drape business analytics dashboard" /></a>
+
+**React · Node.js · Express · Firebase · Chart.js**
+
+[Live application](https://colour-your-drape-frontend.onrender.com/login)
+
+### LockIn Clock
+
+A focus and productivity web application with configurable clocks, motivational quotes, Pomodoro sessions and lock-in mode.
+
+<a href="https://lockin-clock.onrender.com"><img src="./assets/lockin-clock-screen.svg" width="100%" alt="Actual LockIn Clock interface with digital clock, motivational quote and focus controls" /></a>
+
+**React · Tailwind CSS · Framer Motion · LocalStorage**
+
+[Repository](https://github.com/Nikil245/lockin-clock) · [Live application](https://lockin-clock.onrender.com)
+
+---
 
 ## Technology
 
-| Area | Stack |
-| :--- | :--- |
-| Languages | Python · Java · C · JavaScript |
-| Frontend | React · HTML · CSS · Tailwind CSS · Bootstrap · Material UI |
-| Backend | FastAPI · Node.js · Express · REST APIs · WebSockets |
-| Data | PostgreSQL · MySQL · MongoDB · Firebase · Redis |
-| AI & ML | LangGraph · NumPy · Pandas · Scikit-learn · Multi-agent systems |
-| Development | Git · GitHub · Linux · Postman · Docker & Kubernetes (learning) |
+**Languages**  
+Python · Java · JavaScript · C
 
-## Currently exploring
+**Frontend and backend**  
+React · HTML · CSS · Tailwind CSS · FastAPI · Node.js · Express · REST APIs · WebSockets
 
-Backend architecture, system design, intelligent agents and containerized applications.
+**Data and intelligent systems**  
+PostgreSQL · MySQL · MongoDB · Firebase · Redis · LangGraph · NumPy · Pandas · Scikit-learn
 
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Let's connect. Open to internships and meaningful collaborations." />
-</div>
+**Developer tools**  
+Git · GitHub · Linux · Postman · Docker & Kubernetes (learning)
 
-<p align="center"><a href="https://www.linkedin.com/in/nikil-s-suvarna-26bb9037a/">Connect on LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Nikil245">GitHub</a></p>
+## Current focus
+
+Backend architecture, system design, multi-agent AI systems and building practical software.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikil-s-suvarna-26bb9037a/">Connect on LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Nikil245">GitHub</a>
+</p>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 335" width="1200" height="335" role="img" aria-labelledby="title desc">
+<title id="title">Nikil S Suvarna — Full-stack developer and AI &amp; ML engineering student</title><desc id="desc">Minimal charcoal and orange banner with animated geometric orbital lines and a moving accent.</desc>
+<defs><clipPath id="clip"><rect x="1" y="1" width="1198" height="333" rx="21"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171413"/><stop offset="1" stop-color="#0d0d0e"/></linearGradient><radialGradient id="light" cx="88%" cy="55%" r="55%"><stop stop-color="#9c3b14" stop-opacity=".24"/><stop offset="1" stop-color="#111010" stop-opacity="0"/></radialGradient><linearGradient id="accent" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8c2e13"/><stop offset=".46" stop-color="#F0652F"/><stop offset="1" stop-color="#ffb784"/></linearGradient><linearGradient id="shine"><stop stop-color="#F0652F" stop-opacity="0"/><stop offset=".5" stop-color="#ffad73"/><stop offset="1" stop-color="#F0652F" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="335" fill="url(#bg)"/><rect width="1200" height="335" fill="url(#light)"/>
+<g fill="none">
+<g stroke="#F0652F" stroke-opacity=".16" stroke-width="1"><path d="M804 0 v335 M864 0 v335 M924 0 v335 M984 0 v335 M1044 0 v335 M1104 0 v335 M1164 0 v335 M780 47 h420 M780 107 h420 M780 167 h420 M780 227 h420 M780 287 h420"/></g>
+<g transform="translate(988 168)">
+<circle r="126" stroke="#F0652F" stroke-opacity=".12"/>
+<circle r="104" stroke="#F0652F" stroke-opacity=".25" stroke-width="1"/>
+<circle r="82" stroke="#F0652F" stroke-opacity=".22" stroke-width="1"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/><circle r="126" stroke="url(#accent)" stroke-width="2" stroke-dasharray="220 572" stroke-linecap="round"/><circle cx="126" cy="0" r="4.5" fill="#ffab70" stroke="none"/></g>
+<g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="13s" repeatCount="indefinite"/><circle r="104" stroke="#F0652F" stroke-width="2.5" stroke-dasharray="125 529" stroke-linecap="round"/><circle cx="104" cy="0" r="3" fill="#ffa56e" stroke="none"/></g>
+<circle r="82" stroke="#f0652f" stroke-width="1.4" stroke-dasharray="38 478"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></circle>
+<path d="M-34 0 H34 M0 -34 V34" stroke="#F0652F" opacity=".24"/>
+<circle r="7" fill="#F0652F" stroke="none"><animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/></circle>
+</g></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="51" y="56" font-size="17" letter-spacing="2.1" font-weight="700" fill="#fc9460">FULL-STACK DEVELOPER</text>
+<text x="46" y="144" font-size="69" font-weight="700" letter-spacing="-3.4" fill="#fff8f2">Nikil S Suvarna</text>
+<text x="51" y="196" font-size="27" fill="#ece3dc" font-weight="500">AI &amp; ML Engineering Student at <tspan fill="#ff9157" font-weight="700">MITE</tspan></text>
+<text x="51" y="239" font-size="23" fill="#c9beb6">Building intelligent systems and real-world applications.</text>
+<rect x="51" y="268" width="630" height="2" rx="1" fill="#593522"/>
+<rect x="51" y="268" width="126" height="2" fill="url(#shine)"><animate attributeName="x" values="51;555;51" dur="7s" repeatCount="indefinite"/></rect>
+<circle cx="57" cy="298" r="5" fill="#F0652F"/><circle cx="57" cy="298" r="5" fill="none" stroke="#F0652F"><animate attributeName="r" values="5;12;5" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="73" y="304" font-size="19" fill="#ddd2c8">Open to internships &amp; collaborations</text>
+</g></g><rect x="1" y="1" width="1198" height="333" rx="21" fill="none" stroke="#6d4732" stroke-width="1.5"/>
+</svg>
